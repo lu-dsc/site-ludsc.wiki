@@ -1,4 +1,4 @@
-We have written our privacy policy to be understandable for humans (not just lawyers). By using our app Little Bob, future products, services or features we develop and introduce, you consent to collecting, processing and disclosing data concerning you in accordance with this privacy policy.
+We have written our privacy policy to be understandable for humans (not just lawyers). By using future products, services or features we develop and introduce, you consent to collecting, processing and disclosing data concerning you in accordance with this privacy policy.
 
 ## Data collection and processing
 
